@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informatics Laboratory</title>
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/tp.css">
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+
+    <section class="hero">
+        <img src="assets/lab.jpeg" alt="Laboratory">
+        <div class="hero-content">
+            <h1>Tugas Pendahuluan</h1>
+            <p>Kelola Tugas Pendahuluan!</p>
+            <button id="tambahBtn">
+                <img src="assets/tambah.png" alt="Tambah">
+                <span>Tambah</span>
+            </button>
+        </div>
+    </section>
+
+    <section class="cards">
+        <div class="container">
+            <div class="card" id="card1">
+                <img src="assets/lab.jpeg" alt="Laboratory">
+                <div class="card-body">
+                    <h3>TP WEBPRO</h3>
+                    <p class="materi">Introduce HTML</p>
+                    
+                    <div class="info">
+                        <div>
+                            <img src="assets/deadline.png" alt="Deadline">
+                            <span>Deadline 24 November 2025, 06.00 WIB</span>
+                        </div>
+                        <div>
+                            <img src="assets/tools.png" alt="Tools">
+                            <span>VSCode</span>
+                        </div>
+                    </div>
+
+                    <div class="actions">
+                        <button class="edit" onclick="editCard(1)">
+                            <img src="assets/edit.png" alt="Edit">
+                            <span>Edit</span>
+                        </button>
+                        <button class="hapus" onclick="hapusCard(1)">
+                            <img src="assets/hapus.png" alt="Hapus">
+                            <span>Hapus</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="modalTambah">
+        <div class="modal-content">
+            <h2 id="modalTitle">Tambah TP</h2>
+              
+            <form id="formTambah">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Nama TP</label>
+                        <input type="text" id="namaTP" placeholder="mis: TP WEBPRO" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Materi TP</label>
+                        <input type="text" id="materiTP" placeholder="mis: Introduce HTML" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Deadline</label>
+                        <input type="text" id="deadline" placeholder="mis: Deadline 24 November 2025, 06.00 WIB" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Tools</label>
+                        <input type="text" id="tools" placeholder="mis: VSCode" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Upload Gambar</label>
+                        <input type="file" id="uploadGambar" accept="image/*">
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-batal" onclick="tutupModal()">Batal</button>
+                    <button type="submit" class="btn-simpan">Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="modalKonfirmasi">
+        <div class="modal-content modal-konfirmasi">
+            <h2>Anda yakin ingin menghapus?</h2>
+            <div class="konfirmasi-actions">
+                <button class="btn-batal-konfirmasi" onclick="tutupKonfirmasi()">Batal</button>
+                <button class="btn-hapus-konfirmasi" onclick="konfirmasiHapus()">Hapus</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script/load-header.js"></script>
+    <script src="script/header.js"></script>
+    <script src="script/tp.js"></script>
+</body>
+</html>
